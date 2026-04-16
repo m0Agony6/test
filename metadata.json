@@ -1,0 +1,6 @@
+{
+  "name": "棋友杯竞赛管理系统",
+  "description": "东北电力大学‘棋友杯’竞赛管理系统，支持围棋、象棋、五子棋的积分编排、对战表生成及实时排名导出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
